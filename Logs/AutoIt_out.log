@@ -1,0 +1,33 @@
++>15:09:54 Starting AutoIt3Wrapper (21.316.1639.1) from:powershell.exe (10.0.26100.4741)  Keyboard:00000409  OS:WIN_11/2009  CPU:X64 OS:X64  Environment(Language:0409)
+>Running AU3Check (3.3.18.0)  from:C:\GenP-BuildEnv\AutoIt\install  input:E:\GenP_3.7.1_SOURCE-CGP\genp-3.7.1-src\GenP\GenP-3.7.1.au3
++>15:09:54 AU3Check ended.rc:0
+>Running Au3Stripper (21.316.1639.0)  from:C:\GenP-BuildEnv\AutoIt\install\SciTe\Au3Stripper cmdline:
+- 2.48 Iteration 1 Strip Functions result: Output  11918 lines, stripped 18380 Func lines and 20541 Commentlines
+- 9.00 Iteration 2 Strip Variables result: Output  5593 lines and stripped 6325 lines
+- 9.77 Iteration 3 Strip Variables result: Output  5398 lines and stripped 195 lines
+- 10.50 Iteration 4 Strip Variables result: Output  5392 lines and stripped 6 lines
+- 11.23 Iteration 5 Strip Variables result: Output  5392 lines and stripped 0 lines
++> Source    51452 lines 2334231 Characters.
++> Stripped  24906 Func/Var lines and  20541 comment lines, Total 2123824 Characters.
++> Saved     88% lines 90% Characters.
++> Au3Stripper v21.316.1639.0 finished created:E:\GenP_3.7.1_SOURCE-CGP\genp-3.7.1-src\GenP\GenP-3.7.1_stripped.au3
++>15:10:06 Au3Stripper ended.rc:0
+>Running AU3Check (3.3.18.0)  from:C:\GenP-BuildEnv\AutoIt\install  input:E:\GenP_3.7.1_SOURCE-CGP\genp-3.7.1-src\GenP\GenP-3.7.1_stripped.au3
++>15:10:06 AU3Check ended.rc:0
+>Running:(3.3.18.0):C:\GenP-BuildEnv\AutoIt\install\aut2exe\aut2exe.exe  /in "E:\GenP_3.7.1_SOURCE-CGP\genp-3.7.1-src\GenP\GenP-3.7.1_stripped.au3" /out "C:\Users\SinhKhoa\AppData\Local\AutoIt v3\Aut2exe\~AU365.tmp.exe" /nopack /icon "E:\GenP_3.7.1_SOURCE-CGP\genp-3.7.1-src\GenP\Skull.ico" /comp 2 /x64
++>15:10:07 Aut2exe.exe ended.C:\Users\SinhKhoa\AppData\Local\AutoIt v3\Aut2exe\~AU365.tmp.exe. rc:0
+>15:10:07 Performing the Program Resource Update steps:
+...>Updating Program Version information.
+>15:10:07 Program Resource updating finished successfully.
+>Running:(3.91.0.0):C:\GenP-BuildEnv\AutoIt\install\aut2exe\upx.exe" --best --compress-icons=0 --keep-resource=10/SCRIPT "C:\Users\SinhKhoa\AppData\Local\AutoIt v3\Aut2exe\~AU365.tmp.exe"
+                       Ultimate Packer for eXecutables
+                          Copyright (C) 1996 - 2013
+UPX 3.91w       Markus Oberhumer, Laszlo Molnar & John Reiser   Sep 30th 2013
+
+        File size         Ratio      Format      Name
+   --------------------   ------   -----------   -----------
+
+Packed 1 file: 0 ok, 1 error.
+->15:10:08 UPX Ended: rc:1
++>15:10:08 Created program:E:\GenP_3.7.1_SOURCE-CGP\genp-3.7.1-src\GenP\GenP-v3.7.1.exe
++>15:10:08 AutoIt3Wrapper Finished.
